@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+distilbert_results/
+distilbert_sentiment_model/
